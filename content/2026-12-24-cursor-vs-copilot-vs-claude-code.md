@@ -1,5 +1,5 @@
 Title: Cursor vs. Copilot vs. Claude Code: How I Use Each
-Date: 2026-12-07
+Date: 2026-12-23
 Category: Tools
 Tags: GenAI, LLM, AI-coding, Cursor, GitHub-Copilot, Claude-Code, developer-workflow, productivity
 Slug: cursor-vs-copilot-vs-claude-code
